@@ -1,8 +1,9 @@
 {
-  "version": "1.2.0",
-  "build_number": 15,
-  "apk_url": "https://github.com/dreamflow94/koora-app-releases/releases/download/v1.2.0/Koora.apk",
-  "android_url": "https://github.com/dreamflow94/koora-app-releases/releases/download/v1.2.0/Koora.apk",
+  "version": "1.2.1",
+  "build_number": 16,
+  "apk_url": "https://github.com/dreamflow94/koora-app-releases/releases/download/v1.2.1/Koora.apk",
+  "android_url": "https://github.com/dreamflow94/koora-app-releases/releases/download/v1.2.1/Koora.apk",
+  "sha256": "0b92be6d3b7e9bb3fbc89243bf12e78c3345ffc2ce46f27fa748eb0ea338ca13",
   "release_notes": "اصلاحات وتحسينات في الأداء",
   "force_update": true
 }
