@@ -1,9 +1,9 @@
 {
-  "version": "1.3.0",
-  "build_number": 17,
-  "apk_url": "https://github.com/dreamflow94/koora-app-releases/releases/download/v1.3.0/BARWANA_TV.apk",
-  "android_url": "https://github.com/dreamflow94/koora-app-releases/releases/download/v1.3.0/BARWANA_TV.apk",
-  "sha256": "3e8661c99060608220161e834f68cd2411befdc214faf9043225e302a5bc4629",
-  "release_notes": "الاسم الجديد BARWANA TV، إضافة قنوات جديدة من مصدر ثانٍ، وقنوات beIN أولاً",
+  "version": "1.3.3",
+  "build_number": 19,
+  "apk_url": "https://github.com/dreamflow94/koora-app-releases/releases/download/v1.3.3/BARWANA_TV.apk",
+  "android_url": "https://github.com/dreamflow94/koora-app-releases/releases/download/v1.3.3/BARWANA_TV.apk",
+  "sha256": "601477c1e272c034b2133276f0c92d0321a6a518658a82bf177ecf047f6ec7b9",
+  "release_notes": "شكل جديد بالأخضر التيل الداكن",
   "force_update": true
 }
