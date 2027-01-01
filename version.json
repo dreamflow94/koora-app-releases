@@ -1,9 +1,9 @@
 {
-  "version": "1.3.3",
-  "build_number": 19,
-  "apk_url": "https://github.com/dreamflow94/koora-app-releases/releases/download/v1.3.3/BARWANA_TV.apk",
-  "android_url": "https://github.com/dreamflow94/koora-app-releases/releases/download/v1.3.3/BARWANA_TV.apk",
-  "sha256": "601477c1e272c034b2133276f0c92d0321a6a518658a82bf177ecf047f6ec7b9",
-  "release_notes": "شكل جديد بالأخضر التيل الداكن",
+  "version": "1.3.5",
+  "build_number": 20,
+  "apk_url": "https://github.com/dreamflow94/koora-app-releases/releases/download/v1.3.5/BARWANA_TV.apk",
+  "android_url": "https://github.com/dreamflow94/koora-app-releases/releases/download/v1.3.5/BARWANA_TV.apk",
+  "sha256": "dafb67f59e9e43cbf174b547a6fa13707a3f5945fdc8c0d22f0e91831e664ac1",
+  "release_notes": "شكل جديد بالأخضر الداكن",
   "force_update": true
 }
